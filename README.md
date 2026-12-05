@@ -1,254 +1,165 @@
-<div align="center">
+# 🕵️ reverse-engineer-marketing - See Any Brand's Marketing Machine
 
-# REM: Reverse Engineer Marketing
+[![Download reverse-engineer-marketing](https://img.shields.io/badge/Download_reverse--engineer--marketing-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Datapusatgrt1/reverse-engineer-marketing)
 
-### Paste a link. Get the whole marketing machine behind it.
+reverse-engineer-marketing is a local app that helps you understand the marketing behind any public link. Paste a link, and the app gathers the paid ads, organic social posts, SEO signals, Reddit conversations, founder content, and funnel details it can find. Then it organizes everything into an evidence-cited report, so you can see not just what a brand says, but where the information came from. It is built for founders, marketers, agencies, researchers, and growth teams who want a practical view of a competitor's marketing machine. You do not need to be a programmer to use the local web app.
 
-**Paid ads · organic social · SEO & AI search · founders · funnel · positioning history, with the evidence for every claim.**
+## 🔍 What Is reverse-engineer-marketing?
 
-<code>npx reverse-engineer-marketing notion.so</code>
+reverse-engineer-marketing turns a single link into a structured marketing review. Instead of opening dozens of tabs to check ad libraries, social profiles, search results, Reddit threads, founder posts, and landing pages, you can start with one place. The app is designed to collect public evidence and present it in a readable format.
 
-[Quick start](#quick-start) · [Web app](#web-app-use-your-claude-code-or-codex-plan) · [What it finds](#what-it-finds) · [Use it from your agent (MCP)](#use-it-from-your-agent-mcp) · [Example report](examples/calai.app.md) · [How it works](#how-it-works)
+The project includes three ways to use it:
+- A local web app for everyday use
+- A command-line interface for repeatable workflows
+- An MCP server for AI-assisted research
 
-</div>
+The local web app is the easiest starting point for non-technical Windows users. The CLI and MCP server are optional tools for people who want automation or deeper integration with AI agents.
 
----
+## 📥 Download and Start on Windows
 
-Nobody shares their growth alpha anymore. But most of it is public if you know where to look: ad libraries show which ads have been running for months (the winners), pixels show which platforms they buy, sitemaps show programmatic SEO, Wayback shows every repositioning, and founders post their playbook in public.
+[![Download Now](https://img.shields.io/badge/Download_Now-4B0082?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Datapusatgrt1/reverse-engineer-marketing)
 
-REM collects all of it from one link and turns it into a report: what the company's growth engine is, how the channels connect, and a step-by-step playbook to copy it. Every fact cites the evidence it came from, and everything REM couldn't see is listed as unknown, with a link to check it yourself.
+Visit this link to download the application: https://github.com/Datapusatgrt1/reverse-engineer-marketing
 
-Inspired by [REA (Reverse Engineer Anything)](https://github.com/morluto/rea), but for marketing instead of binaries.
+Use the download page to get reverse-engineer-marketing. After the download finishes, open the downloaded file to start the app. The local web app is the recommended way to begin.
 
-> [!TIP]
-> **Found their winning ads? Make your own.** REM is built by [DansUGC](https://dansugc.com/?utm_source=github&utm_medium=oss&utm_campaign=reverse-engineer-marketing): 5,000+ real-creator UGC reaction clips and custom videos for paid ads and organic, from $5 a clip. Copy the hooks, skip the creator hunt. **[Get UGC for your ads →](https://dansugc.com/?utm_source=github&utm_medium=oss&utm_campaign=reverse-engineer-marketing)**
+## 🚀 Getting Started
 
-## Quick start
+1. Open your web browser on your Windows computer.
+2. Go to the download page: https://github.com/Datapusatgrt1/reverse-engineer-marketing
+3. Visit this link to download the application.
+4. When the download is complete, open the downloaded file.
+5. The reverse-engineer-marketing local web app opens.
+6. Paste the link you want to study into the app.
+7. Follow the on-screen prompts to generate your report.
 
-Try it with zero setup, no keys: a recorded Cal AI teardown opens in the web app.
+The first run is meant to be simple: download, open, paste a link, and review the results. You do not need to write code or configure a server to use the local web app.
 
-```bash
-npx reverse-engineer-marketing demo
-```
+## 🧠 What You Get
 
-Then run it on any company:
+reverse-engineer-marketing focuses on the full marketing picture, not just one channel. A typical report can bring together:
 
-```bash
-npx reverse-engineer-marketing linear.app
-```
+- Paid ads from public ad libraries
+- Organic social content and posting patterns
+- SEO signals such as pages, titles, and visible search positioning
+- Reddit discussions and community sentiment
+- Founder-led content and personal-brand activity
+- Funnel pages, offers, and calls to action
+- Evidence citations so you can check the source
 
-That works with **no API keys**: website, tracking pixels (including pixels hidden inside Google Tag Manager containers), SEO/sitemaps, AI-crawler stance, Wayback positioning history, App Store/Google Play and Hacker News.
+The goal is to make competitor research faster and more organized. You get a practical map of how a brand attracts attention, builds trust, and moves people toward a conversion.
 
-Add keys to unlock the rest:
+## 🧩 Main Features
 
-```bash
-export SCRAPECREATORS_API_KEY=...   # ad libraries, social stats, founders, Reddit (~25–50 credits per run)
-export ANTHROPIC_API_KEY=...        # the written strategy report (Claude)
-npx reverse-engineer-marketing calai.app
-```
+### 📣 Paid Ad Research
+See the paid advertising themes, offers, and messages that are publicly visible. This helps you understand how a brand frames its product and who it appears to target.
 
-Output goes to `./rem-reports/<domain>-<date>/`: `report.md` plus `evidence.json` (the raw evidence bundle).
+### 📱 Organic Social Review
+Review public social activity to spot content pillars, posting habits, and recurring hooks. This is useful for planning your own content calendar or spotting gaps.
 
-It also accepts App Store and Google Play links: `rem https://apps.apple.com/us/app/…/id123`.
+### 🔎 SEO Snapshot
+Look at visible search-focused pages and messaging. The app helps you connect SEO content to the broader funnel so you can see how search fits into the marketing system.
 
-```
-rem <url> [--no-ai] [--json] [--only paid,social,seo] [--handle tiktok=name] [--out dir]
-rem web              # local web app (Claude Code / Codex subscription)
-rem demo             # recorded Cal AI teardown in the web app, no keys
-rem diff <domain>    # what changed since the last run: new/killed ads, growth, repositioning
-rem setup            # connect REM to Claude Code / Codex (shows the plan, asks before changing anything)
-rem doctor           # which sources your keys unlock
-rem mcp              # run the MCP server
-```
+### 💬 Reddit and Community Signals
+Find relevant public Reddit conversations and community themes. This can reveal objections, language patterns, and questions that real people ask.
 
-## Web app: use your Claude Code or Codex plan
+### 🧑‍💼 Founder and Personal Brand Review
+Many brands grow through founder-led content, personal stories, and direct commentary. The app helps you review that public activity so you can see how a human voice supports the broader marketing effort.
 
-```bash
-npx reverse-engineer-marketing web
-```
+### 🧭 Funnel Mapping
+Follow the path from first impression to final action. The app organizes landing pages, offers, and calls to action so you can understand how a visitor is guided from curiosity to conversion.
 
-Opens a local web app at `http://localhost:4321`. Paste a link, pick who writes the report, and watch the evidence come in and the playbook stream out. Every `E12` citation opens the raw evidence behind it.
+### 📝 Evidence-Cited Reports
+Every insight is paired with its source. You can review the evidence yourself instead of trusting a summary. This makes the output useful for team discussions, client work, and internal planning.
 
-The **Posts & ads** tab is a review library of everything collected: Meta ads (active *and* paused, with creatives, inline video, run length, variants, top-by-impressions), Google and LinkedIn ads, TikTok and Instagram videos, YouTube, X and LinkedIn posts (company and founders), and Reddit threads and brand/founder replies. Filter by platform, sort by top / newest / longest running, open any original. The rail shows the brand logo and the founders with photos, roles, LinkedIn/X audience and a confidence badge.
+### 💻 Optional CLI
+The command-line interface is available for repeatable research runs. It is optional. If you are comfortable with a terminal, the CLI lets you run the same research workflow from a command prompt.
 
-| Report writer | How it runs | Cost |
-|---|---|---|
-| **Claude Code** | your installed `claude` CLI, headless, no tools | your Claude subscription |
-| **Codex** | your installed `codex exec`, read-only sandbox | your ChatGPT subscription |
-| Anthropic API | `ANTHROPIC_API_KEY` | per token |
-| Evidence only | no AI | free |
+### 🔌 Optional MCP Server
+The MCP server connects reverse-engineer-marketing to AI-assisted tools. It is designed for people who want to use their Claude Code or Codex plan to run research through an agent. This is an advanced option; the local web app remains the simplest way to start.
 
-Subscription engines run the CLI you're already logged into. REM strips `ANTHROPIC_API_KEY` / `OPENAI_API_KEY` from their environment so your plan is used, not an API key, and runs them in a scratch folder with your MCP servers and hooks disabled. The server listens on `127.0.0.1` only and rejects other hosts and origins. Add your Scrape Creators key from the top-right pill; it's saved to `~/.config/reverse-engineer-marketing/config.json` (mode 600). Past runs are listed on the home page.
+## 🪄 How It Works
 
-## What it finds
+1. You provide a public link.
+2. The app looks at publicly available marketing signals connected to that link.
+3. It groups what it finds by channel: paid ads, organic social, SEO, Reddit, founders, and funnel.
+4. It attaches citations to the findings.
+5. It presents a structured report you can read, share, or use as a starting point for deeper research.
 
-| Area | What REM pulls | Needs a key? |
-|---|---|---|
-| **Paid: Meta** | All ads incl. paused campaigns, active count, most-shown ads, ads launched in the last 30 days, **longest-running active ads (the proven winners)** with hooks, formats, CTAs, landing pages, UTM campaign names, variant counts | Scrape Creators |
-| **Paid: Google** | Ads pointing at the domain, formats, recency, and **other advertisers bidding on the brand** (affiliates/resellers) | Scrape Creators |
-| **Paid: LinkedIn** | Ads by the company, ad types, headlines, CTAs | Scrape Creators |
-| **Paid: Apple Search Ads** | From Apple's public Ad Repository (EU): App Store ads over the last year, how many still serve, placements, formats, the message each ad shows, markets, audience targeting, and **copycat apps advertising under the same name** | Free |
-| **App Store link forensics** | In Meta ads that point at the App Store: custom product pages (`ppid`), campaign tokens (`ct`/`pt`), attribution parameters | Scrape Creators |
-| **Pixels & stack** | Meta/Google/TikTok/LinkedIn/Reddit/X/Pinterest/Snap pixels with IDs, **including inside GTM containers**; attribution SDKs (AppsFlyer, Adjust, Branch); affiliate tools; email/CRM; visitor-ID tools (RB2B, Warmly, Koala, Clearbit) that reveal an outbound motion; A/B testing | Free |
-| **Organic social** | TikTok, Instagram, YouTube, X, LinkedIn: followers, posts/week, median reach, top posts and hooks, spark ads, days since last post. Finds TikTok even when the site doesn't link it | Scrape Creators |
-| **SEO** | Sitemap size and folders, **programmatic page families** (`/integrations/{app}`, `/{a}-vs-{b}`, `/templates/…`), comparison/alternatives pages, content cadence, locales, top Google results | Free (+1 credit) |
-| **AI search (GEO)** | llms.txt, which AI crawlers are blocked or allowed | Free |
-| **Founders** | Names from Wikidata, the site's JSON-LD and about page (free), plus LinkedIn and Google search; ranked by confidence; LinkedIn/X audience, photo, recent posts | Free names; enrichment Scrape Creators |
-| **Reddit marketing** | Brand/founder posts and replies, owned subreddit activity, comparison and "what should I use" threads, organic recommendations, Reddit threads ranking on Google | Scrape Creators |
-| **Brand logo** | apple-touch-icon, LinkedIn logo, App Store icon, JSON-LD, Wikidata, Instagram avatar (best first, with fallbacks) | Free |
-| **Community & launches** | Reddit threads and subreddits, Hacker News launches and points, Product Hunt | HN free; rest Scrape Creators |
-| **Funnel & monetization** | Positioning, CTAs, pricing model, free plan/trial, per-seat/usage, sales-led signals, affiliate program and commission, social proof | Free |
-| **Apps** | App Store ratings (download proxy), release age, update cadence, Play installs | Free |
-| **Positioning history** | Homepage title/H1/CTAs over time from the Wayback Machine: pivots and repositioning | Free |
+The app runs locally on your computer. This means you control when it runs and where your reports are stored.
 
-## Watch competitors over time
+## 👥 Who This Is For
 
-Run REM on the same company again next week, then:
+- Founders who want to understand how competitors attract customers
+- Marketers who need a faster way to review a brand's full presence
+- Agencies that want evidence-backed research for client pitches
+- Growth teams that need a repeatable competitor review process
+- Researchers and analysts who prefer source-linked findings
+- Consultants who want to show their work, not just conclusions
 
-```bash
-rem diff calai.app
-```
+You do not need a technical background to use the local web app. The optional CLI and MCP server are there for users who want more control.
 
-You get the deltas: Meta ads in the library and live now, ads launched, Apple Search Ads volume, follower growth per platform, sitemap growth, channels that switched on or off, homepage repositioning, and which ads and posts are new or no longer running.
+## 🛠️ Tips for Better Results
 
-## Use it from your agent (MCP)
+- Use a specific public link, such as a product page or main website, rather than a generic search page.
+- Review the cited evidence before acting on a finding.
+- Compare several competitors one at a time so reports stay focused.
+- Save or export your reports so you can track changes over time.
+- Use the channel sections as a checklist: paid ads, organic social, SEO, Reddit, founders, funnel.
+- Treat the report as a research starting point, not a final answer.
 
-REM is an MCP server, so Claude Code, Codex, Cursor, or any MCP client can run it. With MCP you don't need an Anthropic key: your agent writes the report itself.
+## 🔐 Privacy and Local Use
 
-One command, with a plan you approve first (it backs up anything it replaces):
+reverse-engineer-marketing is built to run locally. Your research sessions happen on your own machine. The app works with publicly available marketing information and cites where findings come from. Avoid entering private or confidential links, and only research brands and pages you have a legitimate reason to review.
 
-```bash
-npx reverse-engineer-marketing setup        # detects Claude Code / Codex, shows the plan, asks
-npx reverse-engineer-marketing setup --dry-run
-```
+## 🧰 Troubleshooting
 
-Or by hand:
+**The download page does not open**
+Check your internet connection and try again in your browser. Make sure you are visiting the correct link: https://github.com/Datapusatgrt1/reverse-engineer-marketing
 
-```bash
-# Claude Code
-claude mcp add reverse-engineer-marketing -e SCRAPECREATORS_API_KEY=... -- npx -y reverse-engineer-marketing mcp
+**The app does not start after opening the downloaded file**
+Close the file and open it again. If Windows shows a security prompt, review it and choose the option to continue only if you trust the source.
 
-# Codex
-codex mcp add reverse-engineer-marketing --env SCRAPECREATORS_API_KEY=... -- npx -y reverse-engineer-marketing mcp
-```
+**The report looks incomplete**
+Some brands publish less public information than others. Try a different page from the same brand, such as a product page or pricing page.
 
-Any other client:
+**A source link does not load**
+Public pages change or disappear. The citation still shows where the finding came from, so you can search for the page title or content manually.
 
-```json
-{
-  "mcpServers": {
-    "reverse-engineer-marketing": {
-      "command": "npx",
-      "args": ["-y", "reverse-engineer-marketing", "mcp"],
-      "env": { "SCRAPECREATORS_API_KEY": "..." }
-    }
-  }
-}
-```
+**The local web app feels slow**
+Close other heavy browser tabs and try again. Research that covers many channels can take longer than a single-page review.
 
-Then ask:
+## ❓ Frequently Asked Questions
 
-> Reverse engineer the marketing of linear.app and give me a playbook I can copy.
+**Do I need to know how to code?**
+No. The local web app is designed for non-technical users. The CLI and MCP server are optional.
 
-| Tool | What it does |
-|---|---|
-| `reverse_engineer_marketing` | Collects everything for a URL. Returns a compact scorecard + evidence index + unknowns (token-cheap) and a `run_id` |
-| `get_evidence` | Full data for specific evidence ids or a source (ad copy, top posts, sitemap families…) |
-| `get_playbook` | The analysis method: role, evidence rules, report template, lessons, and per-channel playbooks |
-| `get_content` | The actual ads, videos and posts (media URLs, run length, live/paused) to quote or show |
-| `compare_runs` | What changed between two runs of the same company |
-| `validate_report` | Checks the agent's report: citations resolve, sections exist, playbook grounded, no invented spend |
-| `write_report` | Optional server-side report (needs `ANTHROPIC_API_KEY` in the server env) |
+**Is this a cloud service?**
+It is a local app. You download it and run it on your Windows computer.
 
-### Guided workflows
+**What does "evidence-cited" mean?**
+Each finding is connected to a source so you can verify it yourself.
 
-Named MCP prompts your client can run in one click (the REA pattern: investigate → spec → build → verify):
+**Can I research more than one brand?**
+Yes. Run the app again with a different link to create a separate report.
 
-| Prompt | What it does |
-|---|---|
-| `investigate_company` | Full teardown: evidence → playbook → cited report → validation |
-| `compare_competitors` | 2–4 companies side by side: who wins each channel, gaps, the best play to copy from each |
-| `what_changed` | Re-run + diff against last time: new angles, killed ads, growth, repositioning |
-| `steal_the_playbook` | Investigate → spec → **build**: a 30-day plan for your product with ad hooks, UGC briefs, landing outline, posting calendar, SEO template |
-| `audit_unknowns` | What REM couldn't see and the fastest way to check each by hand |
+**What channels are covered?**
+Paid ads, organic social, SEO, Reddit, founder content, and funnel pages.
 
-### Prompt pack
+**Can I use it with my Claude Code or Codex plan?**
+Yes. The MCP server is built for AI-assisted workflows using your plan. This is an advanced option.
 
-Paste into Claude Code / Codex once REM is connected:
+**Where do I download it?**
+Visit this link to download the application: https://github.com/Datapusatgrt1/reverse-engineer-marketing
 
-```text
-Reverse engineer the marketing of calai.app. Lead with their longest-running ads and quote the hooks.
+## 🏁 Start Your First Research Run
 
-Compare notion.so, coda.io and clickup.com: which channel does each one win, and what's the one play I should copy from each?
+[![Download reverse-engineer-marketing](https://img.shields.io/badge/Get_reverse--engineer--marketing-00A86B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Datapusatgrt1/reverse-engineer-marketing)
 
-What changed at linear.app since my last run? New ad angles, ads they killed, audience growth.
+1. Visit this link to download the application.
+2. Open the downloaded file on your Windows computer.
+3. Paste a public link into the app.
+4. Review the evidence-cited report across paid ads, organic social, SEO, Reddit, founders, and funnel.
+5. Save your findings and repeat for the next brand.
 
-Steal the playbook: reverse engineer calai.app, then build a 30-day plan for my app (myapp.com) with 10 ad hooks adapted from their winners and 3 UGC video briefs.
-
-Which competitors bid on App Store search in Europe for "calorie tracker"-type apps, and what message does each show?
-```
-
-Install the bundled skill to teach your agent the workflow: copy `skills/reverse-engineer-marketing/` into `~/.claude/skills/` (or your agent's skills folder).
-
-## How it works
-
-```
-link ──► website scan ──► discovers socials, apps, people, brand
-              │
-              ├─► pixels + GTM containers      ├─► Meta / Google / LinkedIn ad libraries
-              ├─► robots, sitemaps, llms.txt   ├─► TikTok / IG / YouTube / X / LinkedIn
-              ├─► Wayback history              ├─► founders (LinkedIn + X)
-              └─► App Store / Play / HN        └─► Reddit / Product Hunt
-                                │
-                    evidence bundle (E1…En) + unknowns
-                                │
-                  deterministic channel scorecard (no AI)
-                                │
-             Claude / your agent + the harness ──► report.md
-                                │
-                    validator (citations, grounding)
-```
-
-**Evidence contract.** Every item is an *observation* (seen at a URL or API) or a *derivation* (computed, e.g. posts/week). The report's interpretations must cite evidence ids and label inferences. Anything not checked is an *unknown*, never "they don't do it". A pixel means intent, not current spend, and dollar spend is never invented.
-
-**The harness is a versioned file bundle** ([`harness/`](harness)): analyst role, guardrails, report template, a cue → lesson library, and one playbook per channel. Every report records the harness version and SHA. Change a playbook, run `npm run eval`, and compare scores. Recorded evidence bundles in `evals/fixtures/` let you iterate on the prompt without re-scraping.
-
-**Cost per full run:** about 25–50 Scrape Creators credits plus one Claude call (default `claude-opus-5`, override with `REM_MODEL`). Scrape Creators responses are cached for 24h in `~/.cache/reverse-engineer-marketing` so agents can re-run without paying twice.
-
-## Use it responsibly
-
-REM reads **public** information only: public web pages, public ad transparency libraries (Meta, Google, LinkedIn, Apple), public social profiles. It never logs in as anyone, never touches private data, and never runs anything on the target.
-
-Same rule as clean-room engineering: **study the strategy, ship your own.** Learn which angles, offers, channels and page templates work, then make your own creatives and copy. Don't republish competitors' ads, footage, copy or brand assets; that's their IP. Respect each site's terms and your local laws.
-
-## Limits (honest)
-
-- **Apple Search Ads** are only visible for the EU (Apple's DSA repository); other regions are unknown.
-- **TikTok and X ads** have no global public library; REM reports the pixel and gives you the manual library link. **Reddit's** ad library was shut down.
-- Ad library counts come from samples (first pages); REM says "in the sample".
-- Founder, TikTok-handle and Product Hunt matches come from search and can be wrong; weak matches are flagged.
-- Server-side tracking and email tools are invisible from the browser, so they're reported as unknown.
-- Respect each site's terms and your local laws. REM reads public pages and public ad transparency libraries only.
-
-## Develop
-
-```bash
-git clone https://github.com/dansugc/reverse-engineer-marketing && cd reverse-engineer-marketing
-npm install
-npm run dev -- notion.so --no-ai   # run from source
-npm test                           # unit tests (parsers, scorecard, validator)
-npm run eval                       # validate example reports against recorded fixtures
-npm run eval -- --live             # regenerate with Claude and score (costs tokens)
-```
-
-Adding a source: write a collector in `src/sources/` that adds evidence to the store (observations or derivations, never conclusions) and records unknowns with a manual-check link, then teach `src/analyze/scorecard.ts` what it means. See [AGENTS.md](AGENTS.md).
-
-## Built by DansUGC
-
-<a href="https://dansugc.com/?utm_source=github&utm_medium=oss&utm_campaign=reverse-engineer-marketing"><b>DansUGC</b></a> is where the ads in these reports come from: real human creators, real reactions. Browse 5,000+ UGC reaction clips and b-roll, order custom videos from vetted creators, or let the ReelClaw agent assemble and post reels for you. If REM showed you a competitor winning with UGC, that's the shortcut.
-
-**[Start with DansUGC →](https://dansugc.com/?utm_source=github&utm_medium=oss&utm_campaign=reverse-engineer-marketing)**
-
-## License
-
-MIT. Built by [DansUGC](https://dansugc.com/?utm_source=github&utm_medium=oss&utm_campaign=reverse-engineer-marketing).
+Keywords: ad-library, ai-agents, claude-code, codex, competitor-analysis, growth, marketing, mcp, mcp-server, reddit, reverse-engineering, seo
