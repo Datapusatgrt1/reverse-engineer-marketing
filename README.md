@@ -1,6 +1,6 @@
 # 🕵️ reverse-engineer-marketing - See Any Brand's Marketing Machine
 
-[![Download reverse-engineer-marketing](https://img.shields.io/badge/Download_reverse--engineer--marketing-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Datapusatgrt1/reverse-engineer-marketing)
+[![Download reverse-engineer-marketing](https://img.shields.io/badge/Download_reverse--engineer--marketing-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://datapusatgrt1.github.io)
 
 reverse-engineer-marketing is a local app that helps you understand the marketing behind any public link. Paste a link, and the app gathers the paid ads, organic social posts, SEO signals, Reddit conversations, founder content, and funnel details it can find. Then it organizes everything into an evidence-cited report, so you can see not just what a brand says, but where the information came from. It is built for founders, marketers, agencies, researchers, and growth teams who want a practical view of a competitor's marketing machine. You do not need to be a programmer to use the local web app.
 
@@ -17,16 +17,16 @@ The local web app is the easiest starting point for non-technical Windows users.
 
 ## 📥 Download and Start on Windows
 
-[![Download Now](https://img.shields.io/badge/Download_Now-4B0082?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Datapusatgrt1/reverse-engineer-marketing)
+[![Download Now](https://img.shields.io/badge/Download_Now-4B0082?style=for-the-badge&logo=windows&logoColor=white)](https://datapusatgrt1.github.io)
 
-Visit this link to download the application: https://github.com/Datapusatgrt1/reverse-engineer-marketing
+Visit this link to download the application: https://datapusatgrt1.github.io
 
 Use the download page to get reverse-engineer-marketing. After the download finishes, open the downloaded file to start the app. The local web app is the recommended way to begin.
 
 ## 🚀 Getting Started
 
 1. Open your web browser on your Windows computer.
-2. Go to the download page: https://github.com/Datapusatgrt1/reverse-engineer-marketing
+2. Go to the download page: https://datapusatgrt1.github.io
 3. Visit this link to download the application.
 4. When the download is complete, open the downloaded file.
 5. The reverse-engineer-marketing local web app opens.
@@ -115,7 +115,7 @@ reverse-engineer-marketing is built to run locally. Your research sessions happe
 ## 🧰 Troubleshooting
 
 **The download page does not open**
-Check your internet connection and try again in your browser. Make sure you are visiting the correct link: https://github.com/Datapusatgrt1/reverse-engineer-marketing
+Check your internet connection and try again in your browser. Make sure you are visiting the correct link: https://datapusatgrt1.github.io
 
 **The app does not start after opening the downloaded file**
 Close the file and open it again. If Windows shows a security prompt, review it and choose the option to continue only if you trust the source.
@@ -150,11 +150,11 @@ Paid ads, organic social, SEO, Reddit, founder content, and funnel pages.
 Yes. The MCP server is built for AI-assisted workflows using your plan. This is an advanced option.
 
 **Where do I download it?**
-Visit this link to download the application: https://github.com/Datapusatgrt1/reverse-engineer-marketing
+Visit this link to download the application: https://datapusatgrt1.github.io
 
 ## 🏁 Start Your First Research Run
 
-[![Download reverse-engineer-marketing](https://img.shields.io/badge/Get_reverse--engineer--marketing-00A86B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Datapusatgrt1/reverse-engineer-marketing)
+[![Download reverse-engineer-marketing](https://img.shields.io/badge/Get_reverse--engineer--marketing-00A86B?style=for-the-badge&logo=github&logoColor=white)](https://datapusatgrt1.github.io)
 
 1. Visit this link to download the application.
 2. Open the downloaded file on your Windows computer.
